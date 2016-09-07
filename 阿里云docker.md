@@ -8,3 +8,7 @@
 #### docker进入与退出
     docker attach docker名字 //进入
     ctrl+p & ctrl+ q
+
+#### jenkins
+    从官方拉取jenkins的docker
+     Jenkins » Manage Jenkins » Global Tool Configuration 里添加名叫M3的maven
