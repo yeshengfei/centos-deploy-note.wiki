@@ -1,4 +1,5 @@
 远程同步代码
+
     rsync -avI dirA/ ubuntu@[your ip]:dirC/
 
 
