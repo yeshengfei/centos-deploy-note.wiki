@@ -15,3 +15,9 @@ ssh免登录
     http://stackoverflow.com/questions/18130164/nodejs-vs-node-on-ubuntu-12-04
 
     sudo ln -s /usr/bin/nodejs /usr/bin/node
+
+
+
+
+[shell 判断目录是否存在](http://www.cnblogs.com/emanlee/p/3583769.html)
+
