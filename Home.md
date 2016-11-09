@@ -2,3 +2,5 @@ Welcome to the centos-deploy-note wiki!
 
 
 [centos 6.x  LAMP](http://www.thinkcmf.com/topic/topic/index/id/179.html)
+>   由于安装php插件会遇上证书问题，所以需要额外一个如下的操作 
+    yum install ca-certificates
