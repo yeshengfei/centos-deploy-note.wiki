@@ -12,3 +12,5 @@ Welcome to the centos-deploy-note wiki!
 [安装高版本gcc] (http://www.cnblogs.com/lzpong/p/5755678.html)
 
 [redis的基础安装] (http://www.cnblogs.com/fhen/p/6039722.html)
+
+[直接安装nodejs二进制编码包](http://jingyan.baidu.com/article/b0b63dbf1f95f14a483070e9.html)
