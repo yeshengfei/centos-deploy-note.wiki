@@ -10,3 +10,5 @@ Welcome to the centos-deploy-note wiki!
     yum install ca-certificates
 
 [安装高版本gcc] (http://www.cnblogs.com/lzpong/p/5755678.html)
+
+[redis的基础安装] (http://www.cnblogs.com/fhen/p/6039722.html)
