@@ -14,3 +14,8 @@ Welcome to the centos-deploy-note wiki!
 [redis的基础安装] (http://www.cnblogs.com/fhen/p/6039722.html)
 
 [直接安装nodejs二进制编码包](http://jingyan.baidu.com/article/b0b63dbf1f95f14a483070e9.html)
+
+
+软链添加
+>    $sudo ln -s /opt/node/node4.1.0/bin/node /usr/bin/node
+    $sudo ln -s /opt/node/node4.1.0/bin/npm /usr/bin/npm
