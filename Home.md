@@ -17,6 +17,6 @@ Welcome to the centos-deploy-note wiki!
 
 
 软链添加
->    $sudo ln -s /opt/node/node4.1.0/bin/node /usr/bin/node
-    
+
+    $sudo ln -s /opt/node/node4.1.0/bin/node /usr/bin/node  
     $sudo ln -s /opt/node/node4.1.0/bin/npm /usr/bin/npm
