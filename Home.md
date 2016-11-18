@@ -21,3 +21,6 @@ Welcome to the centos-deploy-note wiki!
 
     $sudo ln -s /opt/node/node4.1.0/bin/node /usr/bin/node  
     $sudo ln -s /opt/node/node4.1.0/bin/npm /usr/bin/npm
+
+
+[nodejs 与nginx的代理配置](https://www.sep.com/sep-blog/2014/08/20/hosting-the-node-api-in-nginx-with-a-reverse-proxy/)
