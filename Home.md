@@ -26,3 +26,5 @@ Welcome to the centos-deploy-note wiki!
 [nodejs 与nginx的代理配置](https://www.sep.com/sep-blog/2014/08/20/hosting-the-node-api-in-nginx-with-a-reverse-proxy/)
 
 [mongodb安装](http://blog.csdn.net/leshami/article/details/53171375)
+
+[mongodb - php](http://stackoverflow.com/questions/39311011/can-not-connect-to-mongodb-from-php)
