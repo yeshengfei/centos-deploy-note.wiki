@@ -1,6 +1,6 @@
-#mkdir /etc/gitlab/ssl
-#chmod 700 /etc/gitlab/ssl
-#cp luck.crt luck.key /etc/gitlab/ssl/
+mkdir /etc/gitlab/ssl
+chmod 700 /etc/gitlab/ssl
+cp luck.crt luck.key /etc/gitlab/ssl/
 
 编辑/etc/gitlab/gitlab.rb文件,修改成:
 
