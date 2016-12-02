@@ -28,3 +28,5 @@ Welcome to the centos-deploy-note wiki!
 [mongodb安装](http://blog.csdn.net/leshami/article/details/53171375)
 
 [mongodb - php](http://stackoverflow.com/questions/39311011/can-not-connect-to-mongodb-from-php)
+
+[nginx 的二级域名跨域访问配置](http://blog.csdn.net/newjueqi/article/details/51385657)
