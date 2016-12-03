@@ -30,3 +30,5 @@ Welcome to the centos-deploy-note wiki!
 [mongodb - php](http://stackoverflow.com/questions/39311011/can-not-connect-to-mongodb-from-php)
 
 [nginx 的二级域名跨域访问配置](http://blog.csdn.net/newjueqi/article/details/51385657)
+
+[pecl的运行各种warning警告解决。去除配置中一个 -n](http://serverfault.com/questions/589877/pecl-command-produces-long-list-of-errors)
