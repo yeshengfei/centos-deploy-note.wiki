@@ -34,3 +34,5 @@ Welcome to the centos-deploy-note wiki!
 [pecl的运行各种warning警告解决。去除配置中一个 -n](http://serverfault.com/questions/589877/pecl-command-produces-long-list-of-errors)
 
 [云硬盘挂载与磁盘分区](http://jingyan.baidu.com/article/48b37f8d393e9c1a65648847.html)
+
+[composer中国镜像优化](http://pkg.phpcomposer.com)
