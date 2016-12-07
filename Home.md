@@ -36,3 +36,5 @@ Welcome to the centos-deploy-note wiki!
 [云硬盘挂载与磁盘分区](http://jingyan.baidu.com/article/48b37f8d393e9c1a65648847.html)
 
 [composer中国镜像优化](http://pkg.phpcomposer.com)
+
+[centos添加用户](http://blog.csdn.net/neal_ke/article/details/46291437)
