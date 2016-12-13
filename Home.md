@@ -38,3 +38,5 @@ Welcome to the centos-deploy-note wiki!
 [composer中国镜像优化](http://pkg.phpcomposer.com)
 
 [centos添加用户](http://blog.csdn.net/neal_ke/article/details/46291437)
+
+[jenkins 远程同步代码与证书安装](http://blog.droidking.com/?p=130)
