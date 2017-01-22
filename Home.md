@@ -43,3 +43,6 @@ Welcome to the centos-deploy-note wiki!
 [nginx openssl 安全配置](http://www.oschina.net/translate/strong_ssl_security_on_nginx)
 
 [mysql数据迁移](http://www.jb51.net/article/97179.htm)
+
+[安装xcache](https://segmentfault.com/a/1190000005668304)
+注意要通过phpize来生成配置文件
