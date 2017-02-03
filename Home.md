@@ -3,7 +3,7 @@ Welcome to the centos-deploy-note wiki!
 
 [安装 php5.6](http://www.blogjava.net/nkjava/archive/2015/01/20/422289.html)
 
-[安装 mysql5.6](http://www.cnblogs.com/njl041x/p/6204087.html)
+[安装 mysql5.6](http://www.cnblogs.com/njl041x/p/6204087.html) (并且通过 rpm -ihv MySQL-shared-compat来安装兼容插件，解决yum conflict)
 
 [redis安装](http://blog.csdn.net/ludonqin/article/details/47211109)
 
