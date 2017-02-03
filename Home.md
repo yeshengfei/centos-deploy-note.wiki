@@ -3,6 +3,8 @@ Welcome to the centos-deploy-note wiki!
 
 [安装 php5.6](http://www.blogjava.net/nkjava/archive/2015/01/20/422289.html)
 
+[安装 mysql5.6](http://www.cnblogs.com/njl041x/p/6204087.html)
+
 [redis安装](http://blog.csdn.net/ludonqin/article/details/47211109)
 
 [centos 6.x  LAMP](http://www.thinkcmf.com/topic/topic/index/id/179.html)
