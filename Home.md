@@ -17,6 +17,8 @@ Welcome to the centos-deploy-note wiki!
 
 [直接安装nodejs二进制编码包](http://jingyan.baidu.com/article/b0b63dbf1f95f14a483070e9.html)
 
+[nodejs pm2](http://www.jianshu.com/p/fdc12d82b661)
+
 [额外参考信息](http://blog.techbeta.me/2015/10/nodejs-install-in-linux/)
 
 软链添加
