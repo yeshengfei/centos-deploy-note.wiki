@@ -15,6 +15,8 @@ Welcome to the centos-deploy-note wiki!
 
 [redis的基础安装] (http://www.cnblogs.com/fhen/p/6039722.html)
 
+    sudo pecl install redis  //php.ini中需要增加一个扩展依赖extension=redis.so
+
 [直接安装nodejs二进制编码包](http://jingyan.baidu.com/article/b0b63dbf1f95f14a483070e9.html)
 
 [nodejs pm2](http://www.jianshu.com/p/fdc12d82b661)
