@@ -52,3 +52,6 @@ Welcome to the centos-deploy-note wiki!
 
 [安装xcache](https://segmentfault.com/a/1190000005668304)
 注意要通过phpize来生成配置文件
+
+
+[ngrok的内网穿透解决方案](https://xicheng412.github.io/2016/09/27/ngrok-config/)
