@@ -55,6 +55,7 @@ Welcome to the centos-deploy-note wiki!
 
 
 [ngrok的内网穿透解决方案](https://xicheng412.github.io/2016/09/27/ngrok-config/)
+[ngrok的内网穿透方案参考二](http://blog.csdn.net/lw_chen/article/details/53419665)
 
 
 [centos 6.5 + php7](http://blog.csdn.net/boolbo/article/details/52353042)
