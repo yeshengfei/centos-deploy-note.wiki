@@ -31,6 +31,15 @@ Welcome to the centos-deploy-note wiki!
     $ sudo ln -s /opt/node/node4.1.0/bin/npm /usr/bin/npm
 ```
 
+docker-compose 安装
+依赖 python pip
+
+```bash
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py
+pip install docker-compose
+```
+
 
 [nodejs 与nginx的代理配置](https://www.sep.com/sep-blog/2014/08/20/hosting-the-node-api-in-nginx-with-a-reverse-proxy/)
 
