@@ -23,11 +23,13 @@ Welcome to the centos-deploy-note wiki!
 
 [额外参考信息](http://blog.techbeta.me/2015/10/nodejs-install-in-linux/)
 
-软链添加
-    $ xz node-v8.12.0-linux-x64.tar.xz
-    $ tar xvf node-v8.12.0-linux-x64.tar 
+软链添加  
+```bash
+    $ xz node-v8.12.0-linux-x64.tar.xz  
+    $ tar xvf node-v8.12.0-linux-x64.tar   
     $ sudo ln -s /opt/node/node4.1.0/bin/node /usr/bin/node  
     $ sudo ln -s /opt/node/node4.1.0/bin/npm /usr/bin/npm
+```
 
 
 [nodejs 与nginx的代理配置](https://www.sep.com/sep-blog/2014/08/20/hosting-the-node-api-in-nginx-with-a-reverse-proxy/)
