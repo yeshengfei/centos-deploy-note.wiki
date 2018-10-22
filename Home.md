@@ -37,7 +37,8 @@ docker-compose 安装
 ```bash
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python get-pip.py
-pip install docker-compose
+# 忽略centos中的 requests 冲突
+pip install docker-compose --ignore-installed requests
 ```
 
 
