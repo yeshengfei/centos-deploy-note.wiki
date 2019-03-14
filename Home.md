@@ -25,7 +25,7 @@ Welcome to the centos-deploy-note wiki!
 
 软链添加  
 ```bash
-    $ xz node-v8.12.0-linux-x64.tar.xz  
+    $ xz -d node-v8.12.0-linux-x64.tar.xz  
     $ tar xvf node-v8.12.0-linux-x64.tar   
     $ sudo ln -s /opt/node/node4.1.0/bin/node /usr/bin/node  
     $ sudo ln -s /opt/node/node4.1.0/bin/npm /usr/bin/npm
